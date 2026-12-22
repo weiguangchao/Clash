@@ -21,9 +21,7 @@ payload:
   - DOMAIN-SUFFIX,390kk.com
   - DOMAIN-SUFFIX,qaiu.top
   - DOMAIN-SUFFIX,wggc.top
-  - DOMAIN,cm.cdn.am.in
-  - DOMAIN,ct.cdn.am.in
-  - DOMAIN,cu.cdn.am.in
+  - DOMAIN-SUFFIX,cdn.am.in
   - DOMAIN,ru-e.cdn.bgp.yt
   - DOMAIN-KEYWORD,yiy
   - DOMAIN-KEYWORD,dynv6
